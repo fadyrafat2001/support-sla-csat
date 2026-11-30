@@ -13,8 +13,8 @@ Which ticket categories miss their resolution SLA most often, and are late ticke
 - **Agents range from 68% to 90%** SLA met (Hassan 68.0%, Rana 70.0% at the low end; Karim 90.0%, Laila 89.5% at the high end). By tier: L1 83.1%, L2 78.8%, L3 77.8%.
 - **No monthly trend** (77% to 88% between January and June).
 
-![sla and csat](sla_and_csat.png)
-![sla by month](sla_by_month.png)
+![sla and csat](images/sla_and_csat.svg)
+![sla by month](images/sla_by_month.svg)
 
 ## Method
 Cleaning rules (same as `Queries.pq`):
